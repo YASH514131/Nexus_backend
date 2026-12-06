@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-06T15:03:55Z",
+  "version": "2026-12-06T23:53:12Z",
   "dataset_url": "https://huggingface.co/datasets/Yash514311/nexus-jobs/resolve/main/jobs.zip",
-  "hash": "9f55548aba62a9dc40460116d3b631f55fa7c04cfae4ad54fc92db2d1247358a",
+  "hash": "9f33799afb3e3f4d6dc89fe20aabeb045c56f591104696a522bb7e90d1da12fc",
   "min_app_version": "3.0.0",
-  "new_job_count": 3686
+  "new_job_count": 3705
 }
